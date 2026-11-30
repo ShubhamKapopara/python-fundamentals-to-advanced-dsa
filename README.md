@@ -625,16 +625,24 @@ Chapters and folders are added incrementally as each topic is studied, practiced
 Current structure:
 
 ```text
-python-fundamentals-refresh/
+python-fundamentals-to-advanced-dsa/
 │
 ├── README.md
 │
 └── 01-python-fundamentals/
-    └── 01-introduction/
+    ├── 01-introduction/
+    │   ├── README.md
+    │   ├── 01_hello_world.py
+    │   ├── 02_comments.py
+    │   └── 03_print_function.py
+    │
+    └── 02-variables-and-data-types/
         ├── README.md
-        ├── 01_hello_world.py
-        ├── 02_comments.py
-        └── 03_print_function.py
+        ├── 01_variables_and_identifiers.py
+        ├── 02_numeric_data_types.py
+        ├── 03_string_boolean_none.py
+        ├── 04_type_checking_and_conversion.py
+        └── 05_mutability_and_identity.py
 ```
 
 Future sections in the learning roadmap will be added when their study begins.
