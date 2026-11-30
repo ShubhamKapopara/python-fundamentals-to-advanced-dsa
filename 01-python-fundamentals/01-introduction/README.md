@@ -14,19 +14,6 @@ By the end of this chapter, you should be able to:
 - Use the `sep` and `end` parameters.
 - Understand basic Python syntax, case sensitivity, and indentation.
 
-## Topics
-
-1. What is Python?
-2. Features and common uses of Python
-3. Python interpreter and execution
-4. Running Python in interactive mode and script mode
-5. Writing and running a `.py` file
-6. Comments and docstrings
-7. The `print()` function
-8. The `sep` and `end` parameters
-9. Basic syntax and indentation
-10. Python case sensitivity
-
 ## Practice Files
 
 | File | Topic |
