@@ -22,7 +22,7 @@ By the end of this chapter, you should be able to:
 | `02_comments.py` | Single-line comments and documentation strings |
 | `03_print_function.py` | Printing text, numbers, and multiple values |
 
-## Interview Questions and Answers
+## Questions and Answers
 
 Use these questions to prepare for beginner-level Python interviews. Try explaining each answer in your own words before reviewing it.
 
@@ -215,41 +215,4 @@ The value returned by `get_sum()` can be stored and reused. Printing a value doe
 | Is Python case-sensitive? | Yes |
 | Is Python compiled or interpreted? | Commonly called interpreted; CPython compiles to bytecode |
 
-## Practice Checklist
 
-- [ ] Explain what Python is in your own words.
-- [ ] Name at least five features of Python.
-- [ ] Give examples of areas where Python is used.
-- [ ] Explain the basic role of the Python interpreter.
-- [ ] Describe the difference between interactive mode and script mode.
-- [ ] Run a Python file from your editor or terminal.
-- [ ] Write and run a Hello, World! program.
-- [ ] Add comments to a program.
-- [ ] Explain the difference between comments and docstrings.
-- [ ] Use `print()` with strings, numbers, and multiple values.
-- [ ] Experiment with the `sep` and `end` parameters.
-- [ ] Demonstrate correct indentation.
-- [ ] Explain Python case sensitivity.
-- [ ] Answer the interview questions without copying the answers.
-
-## Practical Assignments
-
-Complete these exercises yourself and add your solutions to this chapter:
-
-1. Write a program that prints `Hello, World!`.
-2. Write a program containing three comments explaining what the program does.
-3. Print a name, an age, and a favorite programming language using `print()`.
-4. Print three programming languages separated by ` | ` using `sep`.
-5. Print two sentences on the same line using `end`.
-6. Write an `if` statement that demonstrates correct indentation.
-7. Create a program demonstrating Python's case sensitivity.
-
-## Key Reminders
-
-- Python executes statements in order unless control-flow statements change that order.
-- Indentation is part of Python syntax, not just a formatting preference.
-- The default `sep` value in `print()` is a space.
-- The default `end` value in `print()` is a newline.
-- Comments and docstrings serve different purposes.
-
-Complete the examples and practical assignments yourself. Make sure you can explain the interview questions in your own words before moving to Chapter 2.
