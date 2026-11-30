@@ -620,37 +620,24 @@ Apply concepts through small and progressively larger projects.
 
 # Repository Structure
 
+Chapters and folders are added incrementally as each topic is studied, practiced, and documented. The repository will grow one chapter at a time rather than containing empty folders for future topics.
+
+Current structure:
+
 ```text
 python-fundamentals-refresh/
 │
 ├── README.md
-├── progress-tracker.md
 │
-├── 01-python-fundamentals/
-├── 02-python-data-structures/
-├── 03-functions-and-modules/
-├── 04-intermediate-python/
-├── 05-advanced-python/
-├── 06-testing-and-code-quality/
-│
-├── 07-dsa-foundations/
-├── 08-arrays-and-strings/
-├── 09-searching-and-sorting/
-├── 10-hashing/
-├── 11-linked-lists/
-├── 12-stacks-and-queues/
-├── 13-recursion-and-backtracking/
-├── 14-trees-and-heaps/
-├── 15-graphs/
-├── 16-greedy-algorithms/
-├── 17-dynamic-programming/
-├── 18-advanced-algorithms/
-│
-├── 19-problem-solving-patterns/
-├── 20-coding-interview-practice/
-│
-└── 21-python-projects/
+└── 01-python-fundamentals/
+    └── 01-introduction/
+        ├── README.md
+        ├── 01_hello_world.py
+        ├── 02_comments.py
+        └── 03_print_function.py
 ```
+
+Future sections in the learning roadmap will be added when their study begins.
 
 ---
 
