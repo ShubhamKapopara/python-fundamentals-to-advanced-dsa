@@ -636,13 +636,21 @@ python-fundamentals-to-advanced-dsa/
     │   ├── 02_comments.py
     │   └── 03_print_function.py
     │
-    └── 02-variables-and-data-types/
+    ├── 02-variables-and-data-types/
+    │   ├── README.md
+    │   ├── 01_variables_and_identifiers.py
+    │   ├── 02_numeric_data_types.py
+    │   ├── 03_string_boolean_none.py
+    │   ├── 04_type_checking_and_conversion.py
+    │   └── 05_mutability_and_identity.py
+    │
+    └── 03-input-and-output/
         ├── README.md
-        ├── 01_variables_and_identifiers.py
-        ├── 02_numeric_data_types.py
-        ├── 03_string_boolean_none.py
-        ├── 04_type_checking_and_conversion.py
-        └── 05_mutability_and_identity.py
+        ├── 01_input_function.py
+        ├── 02_input_type_conversion.py
+        ├── 03_formatted_output.py
+        ├── 04_escape_sequences.py
+        └── 05_input_output_practice.py
 ```
 
 Future sections in the learning roadmap will be added when their study begins.
