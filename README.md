@@ -644,13 +644,24 @@ python-fundamentals-to-advanced-dsa/
     │   ├── 04_type_checking_and_conversion.py
     │   └── 05_mutability_and_identity.py
     │
-    └── 03-input-and-output/
+    ├── 03-input-and-output/
+    │   ├── README.md
+    │   ├── 01_input_function.py
+    │   ├── 02_input_type_conversion.py
+    │   ├── 03_formatted_output.py
+    │   ├── 04_escape_sequences.py
+    │   └── 05_input_output_practice.py
+    │
+    └── 04-operators/
         ├── README.md
-        ├── 01_input_function.py
-        ├── 02_input_type_conversion.py
-        ├── 03_formatted_output.py
-        ├── 04_escape_sequences.py
-        └── 05_input_output_practice.py
+        ├── 01_arithmetic_operators.py
+        ├── 02_comparison_operators.py
+        ├── 03_assignment_operators.py
+        ├── 04_logical_operators.py
+        ├── 05_bitwise_operators.py
+        ├── 06_membership_and_identity_operators.py
+        ├── 07_operator_precedence.py
+        └── 08_operators_practice.py
 ```
 
 Future sections in the learning roadmap will be added when their study begins.
