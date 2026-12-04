@@ -652,16 +652,26 @@ python-fundamentals-to-advanced-dsa/
     │   ├── 04_escape_sequences.py
     │   └── 05_input_output_practice.py
     │
-    └── 04-operators/
+    ├── 04-operators/
+    │   ├── README.md
+    │   ├── 01_arithmetic_operators.py
+    │   ├── 02_comparison_operators.py
+    │   ├── 03_assignment_operators.py
+    │   ├── 04_logical_operators.py
+    │   ├── 05_bitwise_operators.py
+    │   ├── 06_membership_and_identity_operators.py
+    │   ├── 07_operator_precedence.py
+    │   └── 08_operators_practice.py
+    │
+    └── 05-conditional-statements/
         ├── README.md
-        ├── 01_arithmetic_operators.py
-        ├── 02_comparison_operators.py
-        ├── 03_assignment_operators.py
-        ├── 04_logical_operators.py
-        ├── 05_bitwise_operators.py
-        ├── 06_membership_and_identity_operators.py
-        ├── 07_operator_precedence.py
-        └── 08_operators_practice.py
+        ├── 01_if_statement.py
+        ├── 02_if_else_elif.py
+        ├── 03_nested_conditions.py
+        ├── 04_truthy_falsy_conditions.py
+        ├── 05_conditional_expression.py
+        ├── 06_match_case.py
+        └── 07_conditional_statements_practice.py
 ```
 
 Future sections in the learning roadmap will be added when their study begins.
