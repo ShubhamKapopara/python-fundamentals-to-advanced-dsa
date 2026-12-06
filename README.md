@@ -663,15 +663,26 @@ python-fundamentals-to-advanced-dsa/
     │   ├── 07_operator_precedence.py
     │   └── 08_operators_practice.py
     │
-    └── 05-conditional-statements/
+    ├── 05-conditional-statements/
+    │   ├── README.md
+    │   ├── 01_if_statement.py
+    │   ├── 02_if_else_elif.py
+    │   ├── 03_nested_conditions.py
+    │   ├── 04_truthy_falsy_conditions.py
+    │   ├── 05_conditional_expression.py
+    │   ├── 06_match_case.py
+    │   └── 07_conditional_statements_practice.py
+    │
+    └── 06-loops/
         ├── README.md
-        ├── 01_if_statement.py
-        ├── 02_if_else_elif.py
-        ├── 03_nested_conditions.py
-        ├── 04_truthy_falsy_conditions.py
-        ├── 05_conditional_expression.py
-        ├── 06_match_case.py
-        └── 07_conditional_statements_practice.py
+        ├── 01_for_loop.py
+        ├── 02_range_function.py
+        ├── 03_while_loop.py
+        ├── 04_nested_loops.py
+        ├── 05_loop_control_statements.py
+        ├── 06_loop_else_clause.py
+        ├── 07_loop_patterns.py
+        └── 08_loops_practice.py
 ```
 
 Future sections in the learning roadmap will be added when their study begins.
