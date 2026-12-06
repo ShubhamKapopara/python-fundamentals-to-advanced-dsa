@@ -63,7 +63,28 @@ Build a strong foundation in Python syntax and programming logic.
 - Identity operators
 - Operator precedence and associativity
 
-### 5. Strings
+### 5. Conditional Statements
+- `if`
+- `if-else`
+- `if-elif-else`
+- Nested conditions
+- Short-hand conditional expressions
+- Logical conditions
+- Truthy and falsy values
+
+### 6. Loops
+- `for` loops
+- `while` loops
+- `range()`
+- Nested loops
+- `break`
+- `continue`
+- `pass`
+- Loop `else` clauses
+- Iteration patterns
+- Pattern-printing problems
+
+### 7. Strings
 - String creation and indexing
 - Positive and negative indexing
 - String slicing
@@ -75,27 +96,6 @@ Build a strong foundation in Python syntax and programming logic.
 - String repetition
 - String traversal
 - Basic string problem-solving
-
-### 6. Conditional Statements
-- `if`
-- `if-else`
-- `if-elif-else`
-- Nested conditions
-- Short-hand conditional expressions
-- Logical conditions
-- Truthy and falsy values
-
-### 7. Loops
-- `for` loops
-- `while` loops
-- `range()`
-- Nested loops
-- `break`
-- `continue`
-- `pass`
-- Loop `else` clauses
-- Iteration patterns
-- Pattern-printing problems
 
 ### 8. Basic Programming Practice
 - Number problems
@@ -673,16 +673,27 @@ python-fundamentals-to-advanced-dsa/
     │   ├── 06_match_case.py
     │   └── 07_conditional_statements_practice.py
     │
-    └── 06-loops/
+    ├── 06-loops/
+    │   ├── README.md
+    │   ├── 01_for_loop.py
+    │   ├── 02_range_function.py
+    │   ├── 03_while_loop.py
+    │   ├── 04_nested_loops.py
+    │   ├── 05_loop_control_statements.py
+    │   ├── 06_loop_else_clause.py
+    │   ├── 07_loop_patterns.py
+    │   └── 08_loops_practice.py
+    │
+    └── 07-strings/
         ├── README.md
-        ├── 01_for_loop.py
-        ├── 02_range_function.py
-        ├── 03_while_loop.py
-        ├── 04_nested_loops.py
-        ├── 05_loop_control_statements.py
-        ├── 06_loop_else_clause.py
-        ├── 07_loop_patterns.py
-        └── 08_loops_practice.py
+        ├── 01_string_creation_and_basics.py
+        ├── 02_string_indexing_and_slicing.py
+        ├── 03_string_immutability_and_operations.py
+        ├── 04_common_string_methods.py
+        ├── 05_string_validation_methods.py
+        ├── 06_split_join_and_formatting.py
+        ├── 07_string_traversal_and_patterns.py
+        └── 08_strings_practice.py
 ```
 
 Future sections in the learning roadmap will be added when their study begins.
