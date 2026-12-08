@@ -36,6 +36,28 @@ mixed_text = "Room 204 - A!"
 print(mixed_text)
 print("Length:", len(mixed_text))
 
+# Strings have the built-in data type str.
+name = "Shubham"
+city = "Chicago"
+programming_language = "Python"
+
+print("Name:", name)
+print("City:", city)
+print("Programming language:", programming_language)
+
+print("Name type:", type(name))
+print("City type:", type(city))
+print("Programming language type:", type(programming_language))
+
+# A string containing digits is still a string.
+text_number = "12345"
+integer_number = 12345
+
+print("text_number:", text_number, "| Type:", type(text_number))
+print("integer_number:", integer_number, "| Type:", type(integer_number))
+
+# Practice: Create variables for your name, age, city, and favorite language.
+# Print each value and its data type.
 # Remember: input() returns a string.
 # Convert it when you need a numeric value.
 # age = int(input("Enter your age: "))
