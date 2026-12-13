@@ -5,7 +5,8 @@
 By the end of this chapter, you should be able to:
 
 - Explain what a list is and why lists are used.
-- Create and identify Python lists.
+- Create lists using list literals and the `list()` constructor.
+- Create empty lists and lists from other iterables.
 - Store multiple values in a single list.
 - Understand that lists are ordered and mutable.
 - Recognize that lists can contain duplicate values and different data types.
@@ -17,6 +18,7 @@ By the end of this chapter, you should be able to:
 | File | Topic |
 |---|---|
 | `01_list_basics.py` | Introduction to lists, list properties, data types, length, and indexing |
+| `02_list_creation.py` | Creating lists with literals, empty lists, `list()`, strings, tuples, and `range()` |
 
 ## Questions and Answers
 
@@ -83,6 +85,30 @@ numbers = [10, 20, 30]
 # print(numbers[5])  # IndexError: list index out of range
 ```
 
+### 9. What are the ways to create a list?
+
+You can use square brackets (a list literal) or the `list()` constructor.
+
+```python
+numbers = [10, 20, 30]
+empty_list = []
+also_empty = list()
+from_range = list(range(5))
+```
+
+### 10. What does the `list()` constructor do?
+
+The `list()` constructor creates a list from an iterable, such as a string, tuple, set, or range. It creates a new list containing the iterable's elements.
+
+```python
+letters = list("cat")       # ['c', 'a', 't']
+coordinates = list((2, 4))  # [2, 4]
+```
+
+### 11. What is the difference between `[]` and `list()`?
+
+Both can create an empty list. Square brackets are the most common and direct syntax. `list()` is useful when converting an iterable into a list.
+
 ## Quick Interview Revision
 
 | Question | Key point |
@@ -96,3 +122,5 @@ numbers = [10, 20, 30]
 | What is the first positive index? | `0` |
 | What is the first negative index? | `-1` |
 | What error occurs for an invalid index? | `IndexError` |
+| How can you create a list? | List literal `[]` or `list()` |
+| What does `list(iterable)` do? | Converts an iterable into a new list |
