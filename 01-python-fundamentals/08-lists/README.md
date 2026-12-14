@@ -12,6 +12,8 @@ By the end of this chapter, you should be able to:
 - Recognize that lists can contain duplicate values and different data types.
 - Understand how list length is determined using `len()`.
 - Access list elements using positive and negative indexes.
+- Access elements in nested lists.
+- Check whether an index is valid before accessing an element.
 
 ## Practice Files
 
@@ -19,6 +21,7 @@ By the end of this chapter, you should be able to:
 |---|---|
 | `01_list_basics.py` | Introduction to lists, list properties, data types, length, and indexing |
 | `02_list_creation.py` | Creating lists with literals, empty lists, `list()`, strings, tuples, and `range()` |
+| `03_accessing_list_elements.py` | Positive and negative indexing, variables as indexes, IndexError, safe access, and nested lists |
 
 ## Questions and Answers
 
@@ -109,6 +112,52 @@ coordinates = list((2, 4))  # [2, 4]
 
 Both can create an empty list. Square brackets are the most common and direct syntax. `list()` is useful when converting an iterable into a list.
 
+### 12. What is positive indexing in Python?
+
+Positive indexing accesses elements from the beginning of a list. The first element is at index `0`.
+
+```python
+colors = ["red", "green", "blue"]
+print(colors[0])  # red
+```
+
+### 13. What is negative indexing?
+
+Negative indexing accesses elements from the end of a list. The last element is at index `-1`.
+
+```python
+colors = ["red", "green", "blue"]
+print(colors[-1])  # blue
+```
+
+### 14. What is the difference between `my_list[0]` and `my_list[-1]`?
+
+`my_list[0]` accesses the first element. `my_list[-1]` accesses the last element.
+
+### 15. How can you avoid an IndexError?
+
+Check that the index is within the valid range before accessing the element. For positive indexes, use `0 <= index < len(my_list)`. To allow negative indexes too, use `-len(my_list) <= index < len(my_list)`.
+
+```python
+if 0 <= index < len(numbers):
+    print(numbers[index])
+else:
+    print("Index does not exist")
+```
+
+### 16. How do you access an element inside a nested list?
+
+Use more than one index. The first index selects the inner list, and the next index selects an element inside it.
+
+```python
+matrix = [[1, 2, 3], [4, 5, 6]]
+print(matrix[1][1])  # 5
+```
+
+### 17. What is the time complexity of accessing a list element by index?
+
+It is `O(1)`, or constant time, because Python can directly access the element using its index.
+
 ## Quick Interview Revision
 
 | Question | Key point |
@@ -124,3 +173,7 @@ Both can create an empty list. Square brackets are the most common and direct sy
 | What error occurs for an invalid index? | `IndexError` |
 | How can you create a list? | List literal `[]` or `list()` |
 | What does `list(iterable)` do? | Converts an iterable into a new list |
+| What is positive indexing? | Accessing from the beginning, starting at `0` |
+| What is negative indexing? | Accessing from the end, starting at `-1` |
+| What is nested-list access? | Use multiple indexes, e.g. `matrix[1][1]` |
+| What is index-access time complexity? | `O(1)` |
